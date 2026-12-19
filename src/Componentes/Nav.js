@@ -48,7 +48,7 @@ function Nav({ city, handleCity, handleSubmit, unit, setUnit, handleQuickCity })
                     </form>
 
                     {/* Quick cities */}
-                    <div className="flex items-center gap-2 overflow-x-auto pb-1">
+                    <div className="flex items-center gap-2 overflow-x-auto pb-1 mt-5   ">
                         <p className="text-xs text-gray-400 shrink-0">Quick cities:</p>
                         {
                             QUICK_CITIES.map((cityName) => {
@@ -68,7 +68,7 @@ function Nav({ city, handleCity, handleSubmit, unit, setUnit, handleQuickCity })
                 </div>
 
                 {/* Date and Unit  */}
-                <div className="text-right absolute md:relative top-[60px] right-3 md:top-0 md:right-0">
+                <div className="text-right absolute md:relative top-[62px] right-3 md:top-0 md:right-0">
                     <p className="font-medium md:block hidden">{today}</p>
                     <div className="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-gray-200 md:mt-1">
                         <span
