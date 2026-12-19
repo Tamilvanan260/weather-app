@@ -16,7 +16,7 @@ function Nav({ city, handleCity, handleSubmit, unit, setUnit, handleQuickCity })
     });
 
     return (
-        <header className="bg-white shadow-sm border-b border-gray-200 ">
+        <header className="sticky top-0 z-50 bg-gradient-to-r from-white/90 via-sky-50/90 to-white/90 backdrop-blur-md shadow-sm border-b border-slate-200">
             <nav className="p-3 md:p-4 md:flex md:justify-between md:items-center relative">
                 {/* Header */}
                 <div className="flex items-center  mb-3 md:mb-0 ">
